@@ -27,8 +27,9 @@ Csikszentmihalyi emphasized the importance of skill and challenge being appropri
 ![Flow Image](https://www.fast.ai/posts/2026-01-28-dark-flow/skill-challenge.jpg)
 Figure adopted from: https://pmc.ncbi.nlm.nih.gov/articles/PMC8943660/
 
+"AI agents are amazing and a huge productivity boost. They are also massive slop machines if you turn off your brain and let go completely."[4] Intelligence being a commodity doesn't translate to everyone having equal intelligence.
 
-"AI agents are amazing and a huge productivity boost. They are also massive slop machines if you turn off your brain and let go completely."[4]
+So long as you and everyone else are users of said intelligence, your intended use will be what matters, and therefore your intelligence and clarity of thought will be what matters. Those who think more clearly, are more logical, and who feed more intelligent requests, strategies, wants, priorities, and styles into commoditized intelligence will yield different results. AGI does not flatten the concept of human intelligence. It stretches it out farther than ever. It will highlight the most relevant and least relevant thinkers more than anything ever has.[6]
 
 One thing many of us love about computer programming is our experiences of flow. On the surface, vibe coding can seem to induce a similar flow. However, it often violates the same characteristics of flow that fail with gambling:
 - Vibe coding does not provide clear clues of how well one is performing (and even provides misleading losses disguised as wins).
@@ -44,3 +45,4 @@ Vibe coding provides a misleading feeling of agency. The coder specifies what th
 [3]: Csikszentmihalyi, Mihaly. 1990. Flow: The Psychology of Optimal Experience. Harper & Row.
 [4]: https://lucumr.pocoo.org/2026/1/18/agent-psychosis/
 [5]: https://www.fast.ai/posts/2026-01-28-dark-flow/
+[6]: https://x.com/John4man/status/2128583802549346807
